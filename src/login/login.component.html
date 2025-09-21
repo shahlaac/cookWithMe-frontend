@@ -1,0 +1,26 @@
+<div class="container-fluid vh-100 " style="background-image: url(https://t3.ftcdn.net/jpg/16/11/25/82/360_F_1611258219_HyQSpw2zp5oG5snRns8j0GpCTGDowAq6.jpg); background-repeat: no-repeat; overflow: hidden; background-size:cover ;">
+    <div class="row justify-content-center mt-5 align-items-center">
+        <div class="col-4"></div>
+        <div class="col-4    rounded justify-content-center align-items-center mt-5 p-5">
+            
+            <form  [formGroup]="loginForm" (ngSubmit)="login()" class="p-5 form-control bg-light bg-opacity-25 mt-3" action="">
+                <div class=" text-light d-flex justify-content-center align-items-center mb-3">
+         <a  class="text-light fs-3  fw-bold mt-2 d-flex align-items-center  text-decoration-none" href="">  <img width="40px" src="https://png.pngtree.com/png-vector/20250104/ourmid/pngtree-a-chef-holding-hamburger-and-fries-png-image_15048996.png" alt="">
+               CookWithMe </a>
+        </div>
+                <label  class="form-label text-muted" for="">Email</label>
+                <input formControlName="email" name="email" class="form-control mb-2" type="text" placeholder="Enter Your Email">
+                <label class="form-label text-muted" for="">Password</label>
+                <input formControlName="password" name="password" class="form-control" type="password" placeholder="Enter Your Password">
+<div class="text-center mt-3">
+                <button class="btn btn-success text-center">Login</button>
+
+</div>
+                <p class="text-center mt-3">Don't Have An Account? <a href="register">Register</a></p>
+            </form>
+
+        </div>
+        <div class="col-4"></div>
+    </div>
+   
+</div>

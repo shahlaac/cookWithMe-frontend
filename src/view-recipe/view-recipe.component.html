@@ -1,0 +1,80 @@
+<app-header></app-header>
+
+<div class="container mt-4">
+  <!-- Back Link -->
+  <a href="#" class="d-block mb-3"> Back To Recipe List</a>
+
+  <div class="row">
+    <!-- Left Side: Image -->
+    <div class="col-md-6 text-center">
+      <img width="550px" [src]="aRecipe.image" alt="Recipe Image" class="img-fluid rounded mb-3">
+      
+      <!-- Buttons -->
+      <div class="d-flex justify-content-between mx-5">
+        <button class="btn btn-warning">Download Recipe</button>
+        <button class="btn btn-primary">Save Recipe</button>
+      </div>
+    </div>
+
+    <!-- Right Side: Recipe Info -->
+    <div class="col-md-6">
+      <h4 class="mb-3">{{aRecipe.name}}</h4>
+      <div class="d-flex justify-content-between ">
+        <p class="fw-bold">Cuisine : {{aRecipe.cuisine}}</p>
+        <p class="fw-bold">Servings :{{aRecipe.servings}}</p>
+        <p class="fw-bold">Mode of Cooking : {{aRecipe.difficulty}}</p>
+
+      </div>
+
+      <div class="d-flex justify-content-between me-5 mb-4">
+        <div class="text-center">
+          <i class="bi bi-alarm fs-3"></i>
+          <img width="50px" src="https://cdn-icons-png.flaticon.com/512/651/651203.png" alt="">
+          <p class="mt-2"><strong>Preparation Time</strong><br><span class="text-danger">{{aRecipe.prepTimeMinutes}}</span> Minutes</p>
+        </div>
+        <div class="text-center">
+          <i class="bi bi-clock-history fs-3"></i>
+          <p><strong>Cooking Time</strong><br><span class="text-danger">{{aRecipe.cookTimeMinutes}}</span> Minutes</p>
+        </div>
+        <div class="text-center">
+          <i class="bi bi-egg-fried fs-3"></i>
+                    <img width="50px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaFuM1M7ZksajXiJn5WTjW4FW7x4x_w-Mkwg&s" alt="">
+
+          <p><strong>Calories Per Serving</strong><br>{{aRecipe.caloriesPerServing}}</p>
+        </div>
+      </div>
+
+      <!-- Ingredients -->
+      <h4>Ingredients Needed</h4>
+      <ul>
+       @for (item of aRecipe.ingredients; track $index) {
+        <li>{{item}}</li>
+       }
+        
+      </ul>
+
+      <!-- Instructions -->
+      <h4>Cooking Instruction</h4>
+      <ol>
+        @for (item of aRecipe.instructions; track $index) {
+        <li>{{item}}</li>
+       }
+      </ol>
+    </div>
+  </div>
+
+  <!-- Related Recipes -->
+  <div class="my-5 ">
+    <h4>Related Recipes</h4>
+    <div class="row my-3">
+      @for (item of relatedRecipe; track $index) {
+        <div class="col-md-3 my-3">
+        <img [src]="item.image" class="img-fluid rounded" alt="Related Recipe">
+        <p class="text-center">{{item.name}}</p>
+      </div>
+      }
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>

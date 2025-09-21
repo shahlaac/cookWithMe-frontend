@@ -1,0 +1,40 @@
+<div class="container-fluid vh-100 " style="background-image: url(https://t4.ftcdn.net/jpg/09/48/02/29/360_F_948022911_CcXXQrA7kdNtmWhaTIx8FeIk0SoO8Htg.jpg ); background-repeat: no-repeat; overflow: hidden; background-size:cover ;">
+    <div class="row justify-content-center mt-5 align-items-center gap-3">
+        
+        <div class="col-6   ms-5 rounded justify-content-center align-items-center mt-5 p-5">
+           
+            <form  [formGroup]="registerForm" (ngSubmit)="register()" class="p-5 form-control bg-light text-light bg-opacity-25  mt-3" action="">
+                 <div class=" text-light d-flex justify-content-center align-items-center mb-3">
+         <a  class="text-light fs-3  fw-bold mt-2 d-flex align-items-center  text-decoration-none" href="">  <img width="40px" src="https://png.pngtree.com/png-vector/20250104/ourmid/pngtree-a-chef-holding-hamburger-and-fries-png-image_15048996.png" alt="">
+               CookWithMe</a>
+        </div>
+                <label class="form-label text-light" for="">Username</label>
+                <input formControlName="username" class="form-control mb-2" type="text" placeholder="Enter Your UserName">
+                <label class="form-label text-light" for="">Email</label>
+                <input formControlName="email" class="form-control mb-2" type="email" placeholder="Enter Your Email">
+                <label class="form-label text-light" for="">Password</label>
+                <input formControlName="password" class="form-control" type="password" placeholder="Enter Your Password">
+<div class="text-center mt-3">
+                <button class="btn btn-success">Register</button>
+
+</div>
+                <p class="text-center mt-3">Already Have An Account? <a href="login">Login</a></p>
+            </form>
+
+        </div> 
+        <div class="col-5 text-light">
+            <h5 class="fw-bold">Create New Account</h5>
+            <p>What will you get?</p>
+            <ul>
+                <li>Different Recipes</li>
+                <li>Easy Way to Make Recipes</li>
+                <li>Save Your Favourite Recipes</li>
+                <li>Download Your  Recipes</li>
+
+
+
+            </ul>
+        </div>
+    </div>
+   
+</div>

@@ -1,0 +1,106 @@
+<app-header></app-header>
+<div class="container bg-warning mt-4 h-full ">
+    <div class="row px-5 mx-5">
+        <div class="col-6 p-5 ">
+            <h1 class="text-light ">The Easiest Way to Cook Your Favourite Meals</h1>
+            <p class="text-light ">Discover 100+ recipes in your hand with the best recipe.help you to find the easiest way to cook</p>
+            <button routerLink="all-recipes" class="btn btn-outline-light">Explore Or Recipes</button>
+        </div>
+        <div class="col-6 d-flex justify-content-center align-items-cemter">
+            <img width="400px" src="https://png.pngtree.com/png-vector/20240811/ourmid/pngtree-fruit-and-vegetable-png-image_13446283.png" alt="img">
+        </div>
+    </div>
+
+
+   
+
+</div>
+
+<div class="container mt-5">
+    <div class="row mt-4">
+        <div class="d-flex justify-content-between">
+           <div>
+             <h5 class="fw-bold">Popular Recipe Of The Week</h5>
+             <p>Our Most Popular Recipies of The Week</p>
+           </div>
+
+        <a routerLink="all-recipes" href="">View All</a>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center gap-5 p-5">
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+            </div>
+            <div class="row justify-content-center gap-5 p-5">
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+                <div class="col-md-3">
+                    <img width="100%" src="https://gatheringdreams.com/wp-content/uploads/2022/05/Vegetable-Stir-Fry-Noodles-recipe-square.jpg" alt="">
+                    <p class="fw-bold">Vegetarian stir-fry</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="row mx-5 justify-content-center  align-items-center" style="background-image: url(https://inezspring.com/wp-content/uploads/2025/04/delicious-street-food-still-life-1024x344.jpg);background-size: cover; background-position: center;height: 400px;">
+        <div class="col-6"></div>
+        <div class="col-4   p-4 rounded  bg-light">
+            <h5 class="fw-bold">50+ Recipe That is very Quick and Fast</h5>
+            <p class="text-secondary">Find the perfect food ideas to start your day with quick and easiest way</p>
+
+        </div>
+    </div>
+</div>
+<div class="container mt-5 ">
+    <div class="row mx-5 bg-warning rounded shadow justify-content-center  align-items-center " >
+        <div class="col-5 p-5 justify-content-center  align-items-center">
+            <img width="300px" src="https://www.paytientpayments.com/wp-content/uploads/2024/03/phonelap-higher-res-1024x948.png" alt="">
+        </div>
+        <div class="col-4 p-5">
+           <div class="row flex-wrap justify-content-center align-items-cemter">
+             <h4 class="fw-bold text-light text-center">Download App</h4>
+             <p class="fw-bold text-light text-center">Download the App from App store or Google Play for a better experience</p>
+           </div>
+            <div class="d-flex justify-content-center align-items-center">
+                <img width="120px" height="70px"  src="https://png.pngtree.com/png-vector/20230817/ourmid/pngtree-google-play-app-icon-vector-png-image_9183316.png" alt="">
+                <img width="120px" height="100px"   src="https://www.ecoscanapp.eu/wp-content/uploads/2023/07/download-apple.png" alt="">
+                
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="container">
+  <div class="row p-5">
+    <marquee behavior="scroll" direction="left">
+      @for (item of testimonials; track $index) {
+        <div class="d-inline-block border py-5 px-3 text-center rounded mx-2">
+        <h6>{{item.name}}</h6>
+        <p>{{item.message}}</p>
+      </div>
+      }
+      
+    </marquee>
+  </div>
+</div>
+
+<app-footer></app-footer>
+

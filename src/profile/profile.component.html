@@ -1,0 +1,37 @@
+<app-header></app-header>
+
+<div class="container my-5 ">
+
+  <h2 class="mb-4">My Profile</h2>
+
+  
+  <div class="mb-3">
+   
+    <input 
+      type="file" 
+      #fileInput 
+      accept="image/*" 
+      style="display: none;"
+    >
+
+    <!-- Clickable Image -->
+    <img
+      src="https://cdn-icons-png.flaticon.com/512/72/72737.png"
+      alt="Profile"
+      class="img-thumbnail"
+      style="width: 120px; height: 120px; cursor: pointer;"
+      (click)="fileInput.click()"
+    >
+  </div>
+
+  <button class="btn btn-warning mb-4">Update Profile</button>
+
+  <!-- Recipe Download Section -->
+  <div class="text-start">
+    <h4>Download Recipe List</h4>
+    <p class="text-danger fw-bold">No recipes downloaded yet!!!</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<app-footer></app-footer>

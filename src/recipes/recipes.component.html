@@ -1,0 +1,78 @@
+<app-header></app-header>
+
+<div class="container my-5">
+  <div class="row">
+  
+    <div class="col-md-3">
+      <h6 class="mb-3">Filter</h6>
+      <div class="d-flex flex-column gap-2">
+        <button class="btn btn-outline-warning">All</button>
+
+       
+        <button class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#cuisineCollapse"
+          aria-expanded="false" aria-controls="cuisineCollapse">
+          Cuisine Type
+        </button>
+        <div class="collapse" id="cuisineCollapse">
+          <div class="card card-body">
+           <ul class="list-type-none">
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+
+            
+
+           </ul>
+          </div>
+        </div>
+
+        
+        <button class="btn btn-outline-warning dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#mealCollapse"
+          aria-expanded="false" aria-controls="mealCollapse">
+          Meal Type
+        </button>
+        <div class="collapse" id="mealCollapse">
+          <div class="card card-body">
+            <ul class="list-type-none">
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+            <a class="text-decoration-none text-dark" href=""><li >Asian</li></a>
+
+            
+
+           </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col-md-9">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="mb-0">All Recipes</h3>
+        <input type="text" class="form-control w-50" placeholder="Search your Recipe Name here!!!">
+      </div>
+
+     
+      <div class="row g-4">
+       @for (item of allRecipes; track $index) {
+         <div class="col-md-4">
+          <div class="card shadow-sm " (click)="viewRecipe(item._id)" >
+            <img [src]="item.image" alt="Vegetarian Stir-Fry">
+            <div class="card-body">
+              <p class="card-title">{{item.name}}</p>
+              <p class="text-muted small">Cuisine : {{item.cuisine}}</p>
+            </div>
+          </div>
+        </div>
+       }
+
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+<app-footer></app-footer>
